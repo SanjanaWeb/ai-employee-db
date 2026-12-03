@@ -260,14 +260,6 @@ PORT=5000
 - Deploy `dist` folder to hosting service (Netlify, Vercel, etc.)
 - Update API base URL in `api.js` to production backend URL
 
-## 📄 License
-
-This project is open source and available for educational purposes.
-
-## 🤝 Contributing
-
-Feel free to fork, modify, and use this project for learning and development!
-
 ## 💡 Future Enhancements
 
 - User authentication and authorization
